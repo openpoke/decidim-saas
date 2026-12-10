@@ -34,7 +34,7 @@ GIT
 
 GIT
   remote: https://github.com/openpoke/decidim-module-pokecode.git
-  revision: 91da8f0b9c7db22e3a3f56a7bc78cd6c2ffd848b
+  revision: 3589ccc01093e7b43fb0cbd43054f09549609167
   branch: main
   specs:
     decidim-pokecode (0.4.1)
