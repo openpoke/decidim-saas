@@ -26,7 +26,7 @@ gem "decidim-saas-ehu_agora", path: "decidim-saas-ehu_agora", require: false
 gem "decidim-saas-silly_census", path: "decidim-saas-silly_census", require: false
 gem "decidim-saas-som_mobilitat", path: "decidim-saas-som_mobilitat", require: false
 
-gem "bootsnap", "~> 1.3"
+gem "bootsnap", "~> 1.27"
 gem "faraday"
 gem "puma", ">= 6.3.1"
 
